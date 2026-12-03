@@ -8,3 +8,6 @@ Thumbs.db
 
 # Рабочая тетрадь (не публикуется)
 FGg03-marketplace-cards-workbook.docx
+
+# Рабочие документы Word (не публикуются)
+*.docx
